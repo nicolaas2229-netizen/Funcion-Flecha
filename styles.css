@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600&display=swap");
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    font-family: "Oswald", Arial, sans-serif;
+    color: #fff;
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.9) 100%),
+        linear-gradient(180deg, #2b1055 0%, #7b2d8e 28%, #ff4e50 55%, #fc913a 78%, #f9d423 100%);
+    background-attachment: fixed;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px 28px;
+    background: rgba(10, 10, 10, 0.88);
+    border: 2px solid #000;
+    border-top: 6px solid #6fbf3b;
+    border-radius: 4px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+    margin: 0 0 4px;
+    font-family: "Bebas Neue", Impact, "Arial Black", sans-serif;
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #6fbf3b;
+    text-shadow: 3px 3px 0 #000, 0 0 18px rgba(111, 191, 59, 0.35);
+}
+
+p {
+    margin: 0 0 24px;
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #bdbdbd;
+}
+
+input, button {
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 1rem;
+    padding: 12px 14px;
+    border-radius: 2px;
+    letter-spacing: 1px;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 12px;
+    color: #fff;
+    background: #1a1a1a;
+    border: 2px solid #333;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder {
+    color: #777;
+    text-transform: uppercase;
+}
+
+input:focus {
+    border-color: #6fbf3b;
+    box-shadow: 0 0 10px rgba(111, 191, 59, 0.45);
+}
+
+button {
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: 2px solid #000;
+    transition: transform 0.1s, background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+#btnSaludar {
+    color: #000;
+    background: #6fbf3b;
+    box-shadow: 3px 3px 0 #000;
+}
+
+#btnSaludar:hover {
+    background: #8ae04f;
+    box-shadow: 0 0 16px rgba(111, 191, 59, 0.6), 3px 3px 0 #000;
+}
+
+#btnLimpiar {
+    color: #fff;
+    background: transparent;
+    border-color: #555;
+}
+
+#btnLimpiar:hover {
+    color: #f9d423;
+    border-color: #f9d423;
+}
+
+#resultado {
+    margin-top: 24px;
+    padding: 16px;
+    min-height: 64px;
+    font-family: "Bebas Neue", Impact, "Arial Black", sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #f9d423;
+    background: rgba(255, 255, 255, 0.04);
+    border-left: 5px solid #f9d423;
+    text-shadow: 2px 2px 0 #000;
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 2.4rem; }
+    button { width: 100%; margin-top: 8px; }
+}
